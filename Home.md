@@ -10,4 +10,6 @@
 - How we will go about the next Sprint and what each of us plans to do
 
 ## Create next Sprint project
-- It will be called `Sprint 3 group_project`
+- Will be created on Friday 2/16
+- Sprint 2 will be archived at the same time
+- The new Sprint project will be called `Sprint 3 group_project`
