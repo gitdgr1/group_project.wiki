@@ -4,7 +4,8 @@
 - We will review Sprint 2 to note things that worked well, things that we could improve
 
 ## Identify improvements/problems
-- List of things we can improve
+
+### Chris
 
 - When I uploaded my image file it was looking way too large on the webpage when it was 
   displayed. Johanna helped me to resize it via code. Now it fits perfectly on my page. -Chris
@@ -12,6 +13,9 @@
 - It was suggested by Dinesh that we all have a "return to main" link on our individual pages
   in order to easily get the user back to the main page, which is a great idea that we implemented. -Chris
 
+### Dinesh
+
+- When we finish a task, we should mark it as complete by clicking the checkbox in the Backlog item; this makes it easy for everyone else to see where we are with our work stream
 
 ## Plan next Sprint
 - How we will go about the next Sprint and what each of us plans to do
