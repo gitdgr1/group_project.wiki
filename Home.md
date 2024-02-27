@@ -30,3 +30,7 @@
 - Will be created on Friday 2/16
 - Sprint 2 will be archived at the same time
 - The new Sprint project will be called `Sprint 3 group_project`
+
+Sprint 5 Suggestions
+
+As an idea for Sprint Project 5 I was thinking that we could make a 3rd sub-page that will showcase our projects and experience so far. I have multiple side projects that I would like to highlight and I figured that it would be nice to have a sub-page with a few of those projects with pictures and descriptions of what they do. For other people in the group without physical projects to showcase I was thinking you could have links to work you have done online or elsewhere, or to experiences you have had that you feel were important to your experience in the field of your choice. Some off the group has already done somme of this exposition so if you have other ideas for the next sub-page please feel free to add them.
